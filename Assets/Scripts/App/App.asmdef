@@ -1,0 +1,21 @@
+{
+    "name": "App",
+    "rootNamespace": "",
+    "references": [
+        "UniTask",
+        "UnityEngine.UI",
+        "Shared",
+        "Progression",
+        "Gameplay",
+        "Map"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
