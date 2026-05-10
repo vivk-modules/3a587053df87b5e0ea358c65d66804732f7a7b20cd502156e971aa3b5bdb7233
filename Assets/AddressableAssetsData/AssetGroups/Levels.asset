@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Levels
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: Levels
+  m_GUID: f5299eb98fa0c4f40a6ec5fa03c31d40
+  m_SerializeEntries:
+  - m_GUID: 607ec76da3684dbb8052f8f097e4e434
+    m_Address: Progression/Levels/Level04
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - LevelConfig
+    - Config
+    - Level
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 754b747b296746939248aa775b01245c
+    m_Address: Progression/Levels/Level01
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - LevelConfig
+    - Config
+    - Level
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8cee91de45f947b4b9bb9d55d33eaa33
+    m_Address: Progression/Levels/Level03
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - LevelConfig
+    - Config
+    - Level
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: abd784a994be47ce8603c4d72946b2ff
+    m_Address: Progression/Levels/Level05
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - LevelConfig
+    - Config
+    - Level
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ad3eba6511dc4902a8c966b8b3a32e2f
+    m_Address: Progression/Levels/Level02
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - LevelConfig
+    - Config
+    - Level
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b4ddf343b8f601f439a3752680f1b193
+    m_Address: Progression/Levels/Level06
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - LevelConfig
+    - Config
+    - Level
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 23549189a3a0b8d45ab81a40fa3de4a6, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: f0089b0388b71b1468b445f43d5c3ac4, type: 2}
+    - {fileID: 11400000, guid: 09a23a9380e44d649938ea89be54810c, type: 2}

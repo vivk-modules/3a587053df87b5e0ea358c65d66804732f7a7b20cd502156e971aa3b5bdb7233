@@ -1,0 +1,101 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Configs
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: Configs
+  m_GUID: 783714548738b52418ca906189641771
+  m_SerializeEntries:
+  - m_GUID: 009ac171774f48708719a9607a7ae392
+    m_Address: Configs/Game
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Config
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1ab31a7e0c6c448abd3a189305364a97
+    m_Address: Map/Configs/Map
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Config
+    - Map
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4b83c29d8f1f4360978768da1905bfa8
+    m_Address: Gameplay/Configs/PrefabCatalog
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Config
+    - Gameplay
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5a3f5053fac14c6f90ec551073e182e4
+    m_Address: Gameplay/Configs/Asteroids/Normal
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - AsteroidConfig
+    - Config
+    - Gameplay
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6151277d3d92444e8c543ab5119854ff
+    m_Address: Gameplay/Configs/Asteroids/Heavy
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - AsteroidConfig
+    - Config
+    - Gameplay
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 95ed1b38dd7449a4b6e6c20b5520d30c
+    m_Address: Gameplay/Configs/Ship
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Config
+    - Gameplay
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b0655909226948b2927571ccfd4d3c54
+    m_Address: Gameplay/Configs/Asteroids/Fast
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - AsteroidConfig
+    - Config
+    - Gameplay
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c0a5bfbce9b54b5eaba5dfc90f49105e
+    m_Address: Configs/Audio
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Config
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e3f0c3130ebf4f52b5eb4857ed67d13b
+    m_Address: Configs/Camera
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Config
+    - Shared
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c9c63f84dbc44c929d2fe5aa87dc93e1
+    m_Address: Configs/UI/PrefabCatalog
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Config
+    - Shared
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: df010f988a1a43a79f9b7afaccb3409b
+    m_Address: Gameplay/Configs/Bullet
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Config
+    - Gameplay
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 23549189a3a0b8d45ab81a40fa3de4a6, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: a2050c71f174a8f45962dbacc1b509a6, type: 2}
+    - {fileID: 11400000, guid: 43df8341e58419e44b6c34dfb6b6cd52, type: 2}

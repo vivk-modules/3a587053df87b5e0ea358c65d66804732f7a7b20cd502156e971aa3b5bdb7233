@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1d01fc247be8584d9d05591c3638341, type: 3}
+  m_Name: Level06
+  m_EditorClassIdentifier: 
+  _levelId: level_06
+  _displayName: Sector 06
+  _mapPosition: {x: 160, y: -2080}
+  _possibleTargets:
+  - AsteroidType: 0
+    CountRange:
+      Min: 20
+      Max: 30
+  - AsteroidType: 1
+    CountRange:
+      Min: 3
+      Max: 6
+  - AsteroidType: 2
+    CountRange:
+      Min: 15
+      Max: 30
+  _targetTypeCountRange:
+    Min: 2
+    Max: 3
+  _concurrentAsteroidCountRange:
+    Min: 5
+    Max: 7
+  _spawnIntervalRange:
+    Min: 0.5
+    Max: 0.85

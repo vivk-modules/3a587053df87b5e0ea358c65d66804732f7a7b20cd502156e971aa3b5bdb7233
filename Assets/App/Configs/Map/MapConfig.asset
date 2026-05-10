@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ad5705b53904df08130f17a4a65e3e4, type: 3}
+  m_Name: MapConfig
+  m_EditorClassIdentifier: AstroShooter.Infrastructure::Infrastructure.Configs.MapConfig
+  _mapScreenPrefabAddress: Map/UI/MapScreen
+  _levelPanelPrefabAddress: Map/UI/LevelPanel
+  _levelMarkerPrefabAddress: Map/UI/LevelMarker
+  _mapLinePrefabAddress: Map/UI/MapLine
+  _contentSize: {x: 1080, y: 2200}

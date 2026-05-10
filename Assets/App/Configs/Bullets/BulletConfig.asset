@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 02d29f8a22494bda89ad9ae0e33247cd, type: 3}
+  m_Name: BulletConfig
+  m_EditorClassIdentifier: AstroShooter.Infrastructure::Infrastructure.Configs.BulletConfig
+  _prefabAddress: Gameplay/Bullets/Bullet
+  _speed: 9
+  _damage: 1
+  _lifetimeSeconds: 2.5
+  _fireInterval: 0.25
+  _poolPrewarmCount: 24

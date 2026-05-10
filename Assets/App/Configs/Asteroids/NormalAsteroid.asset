@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 90649a80457c48648967459786d184db, type: 3}
+  m_Name: NormalAsteroid
+  m_EditorClassIdentifier: 
+  _asteroidType: 1
+  _health: 3
+  _speed: 3.4
+  _size: 2.5
+  _scoreReward: 20
+  _prefabAddress: Gameplay/Asteroids/NormalAsteroid
+  _hitVfxAddress: 
+  _destroyVfxAddress: 

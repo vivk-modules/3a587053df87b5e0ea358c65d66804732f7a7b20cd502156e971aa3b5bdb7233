@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: UI
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: UI
+  m_GUID: de60b6dc2c74cbe47a4afe7c1d071161
+  m_SerializeEntries:
+  - m_GUID: 07fec7b3e176b9d46a7e4237921208ec
+    m_Address: Shared/UI/CanvasRoot
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIPrefab
+    - Prefab
+    - Shared
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 360a8c953588c394b8118f9052eebdbb
+    m_Address: Map/UI/LevelMarker
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIPrefab
+    - Prefab
+    - Map
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 383eeacef32c41848821856ccdd3be8e
+    m_Address: Gameplay/UI/GameplayHud
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIPrefab
+    - GameplayPrefab
+    - Prefab
+    - Gameplay
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6ad2f502e15399249b49fa94bcdd815c
+    m_Address: Shared/UI/EventSystem
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIPrefab
+    - Prefab
+    - Shared
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 71c805a4bd15834488604cee9215af06
+    m_Address: Gameplay/UI/DefeatPanel
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIPrefab
+    - GameplayPrefab
+    - Prefab
+    - Gameplay
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 790bcc56cbefcd042a5f8495eed13ebb
+    m_Address: Map/UI/MapScreen
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIPrefab
+    - Prefab
+    - Map
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9347fdbc5bfe18747a0dd3a7ad596249
+    m_Address: Gameplay/UI/VictoryPanel
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIPrefab
+    - GameplayPrefab
+    - Prefab
+    - Gameplay
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b76fe19c5d441944e91f9d5d4e8156cc
+    m_Address: Map/UI/LevelPanel
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIPrefab
+    - Prefab
+    - Map
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bf4e02e8860ca304884bffae3b75ee20
+    m_Address: Gameplay/UI/PausePanel
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIPrefab
+    - GameplayPrefab
+    - Prefab
+    - Gameplay
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ec72102f768924241a03f4a3f2b5a127
+    m_Address: Map/UI/MapLine
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - UIPrefab
+    - Prefab
+    - Map
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 23549189a3a0b8d45ab81a40fa3de4a6, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: eff1c387b72940142ad6be35cb645829, type: 2}
+    - {fileID: 11400000, guid: 7485495932905484aac7b9dc893d759b, type: 2}
